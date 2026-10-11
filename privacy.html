@@ -29,7 +29,7 @@
   </nav>
 
   <h1>Privacy Policy for Connection Canvas</h1>
-  <p class="meta">Connection Canvas · Last updated: October 1, 2026</p>
+  <p class="meta">Connection Canvas · Last updated: October 10, 2026</p>
 
   <p>
     This policy describes how the iOS, iPadOS, and Android app <strong>Connection Canvas</strong>
@@ -50,7 +50,7 @@
   <h2>Information the App stores</h2>
   <p>Depending on how you use the App, it may store on your device (and, if you enable sync, in your private iCloud/CloudKit data):</p>
   <ul>
-    <li><strong>History sessions</strong> — grid faces you loaded or entered (words, emoji, or image data), optional image-day alt labels when present, your color marks, card order, hypotheses text, notepad text, memory snapshots, timestamps, and optional puzzle date / source labels.</li>
+    <li><strong>History sessions</strong> — grid faces you loaded or entered for a 4×4 or 3×3 (words, emoji, or image data), optional image-day alt labels when present, your color marks, card order, your miss-log entries, hypotheses text, notepad text, memory snapshots, timestamps, and optional puzzle date / source labels.</li>
     <li><strong>Settings</strong> — preferences such as appearance, Auto-save History, sort priority, high-contrast cards, and whether History iCloud sync is enabled (stored via system UserDefaults / app settings).</li>
     <li><strong>Private puzzle fingerprints</strong> (when enabled in the build) — a hash of a board’s faces linked to a date <em>you</em> already loaded from the NYT endpoint, used only to suggest a match for later OCR/manual import on your account. This is not a public database.</li>
   </ul>
@@ -80,11 +80,12 @@
     <strong>Apple’s private CloudKit / iCloud</strong> for your Apple ID across your devices.
     Apple’s handling of iCloud data is governed by Apple’s privacy policy and your Apple ID settings.
     You can turn sync off in the App’s Settings (restart may be required) or manage iCloud for the App in iOS Settings.
+    If the History in iCloud differs from this device, the App asks whether to use iCloud or keep this device’s copy; it does not overwrite either silently.
   </p>
 
   <h2>Photos</h2>
   <ul>
-    <li><strong>Photo Library (read)</strong> — only if you pick an existing photo for on-device OCR import of a 4×4 grid.</li>
+    <li><strong>Photo Library (read)</strong> — only when you pick a photo to import. The App reads a 4×4 or 3×3 grid of words from that photo on your device. The photo and the recognized words stay on your device.</li>
     <li><strong>Photo Library (add)</strong> — only if you choose to save a screenshot of your marked grid to Photos.</li>
   </ul>
   <p>
@@ -99,7 +100,16 @@
     Category titles/solutions are stripped and not intended to be stored as answers.
     On image-based puzzle days, card images may be downloaded; image alt text is stored only as optional metadata
     and is <strong>hidden by default</strong> (you may turn on “Alt text” in the app if you want to see it).
+    Card images are fetched over HTTPS only from New York Times hosts and the New York Times game-asset storage hosts the puzzle JSON points to.
     You can avoid network board load by using manual entry, samples, or photo OCR instead.
+  </p>
+  <p>
+    On days that have a 3×3 grid, the App may also request a public New York Times weekly bonus listing
+    (<code>https://www.nytimes.com/svc/games/bonus/week/v1/</code>…<code>.json</code>) to see whether that day has a 3×3,
+    and, when you open the 3×3, the nine faces from a public New York Times JSON URL
+    (<code>https://www.nytimes.com/svc/connections/v2/bonus/</code>…<code>.json</code>).
+    These requests are made from your device over HTTPS, use no account or login, and do not include your History.
+    The App keeps only the nine faces (and the day and puzzle number); category titles and answers are not read or stored.
   </p>
   <p>
     The App may also download a small public list of optional board-chrome recipes
