@@ -13,7 +13,7 @@
     }
     body { max-width: 42rem; margin: 2rem auto; padding: 0 1.25rem 3rem; }
     h1 { font-size: 1.6rem; }
-    h2 { font-size: 1.15rem; margin-top: 1.75rem; }
+    h2 { font-size: 1.15rem; margin-top: 1.75rem; scroll-margin-top: 1rem; }
     p, li { color: #3a3a3c; }
     a { color: #5b2d8e; }
     .meta { color: #636366; font-size: 0.9rem; }
@@ -28,7 +28,7 @@
   </nav>
 
   <h1>Support</h1>
-  <p class="meta">Connection Canvas · iPhone &amp; iPad · Last updated: July 25, 2026</p>
+  <p class="meta">Connection Canvas · iPhone, iPad &amp; Android · Last updated: November 21, 2026</p>
 
   <p>
     Thanks for using <strong>Connection Canvas</strong> — an unofficial assistive scratch-pad
@@ -42,7 +42,7 @@
     <a href="mailto:contact@rodrcode.com?subject=Connection%20Canvas%20Support">contact@rodrcode.com</a>
   </p>
   <p class="meta">
-    Please include your device model, iOS version, and a short description of the issue.
+    Please include your device model, iOS or Android version, and a short description of the issue.
   </p>
 
   <h2>Quick help</h2>
@@ -72,6 +72,8 @@
     Settings → <strong>Sync History with Google</strong>. When on, History can sync across Android
     devices signed into the same Google account via a private Drive app-data folder.
     Turn it off to keep History only on that device. This does not sync with iPhone.
+    Turning sync off leaves any existing Drive copies in place; see
+    <a href="#delete-data">Delete your Connections Canvas data</a> to remove them.
   </p>
 
   <h2>iCloud History</h2>
@@ -91,6 +93,45 @@
   <p>
     Tips are optional thank-yous processed by Apple. They do not unlock features, remove limits, or change the app.
     If products don’t appear, check your network and App Store account; on TestFlight, use a Sandbox Apple ID when testing purchases.
+  </p>
+
+
+  <h2 id="delete-data">Delete your Connections Canvas data</h2>
+  <p>
+    Connection Canvas does not create an account with RODRCODE LLC, and
+    <strong>nothing is stored on RODRCODE servers</strong>.
+    Your work lives on this device. If you turn optional sync on, copies may also
+    live in your own iCloud or Google Drive app-data, not in a RODRCODE account.
+  </p>
+  <p>
+    <strong>On this device.</strong>
+    In Load &amp; History, long-press a purple-ring day on the calendar to delete
+    that day’s save (confirm in the dialog). Delete undated sessions (manual entry,
+    photo OCR, or saved sample practice) under <strong>Other sessions</strong>
+    (swipe to delete). Uninstalling the app removes remaining on-device data.
+  </p>
+  <p>
+    <strong>Android — optional Google Drive sync.</strong>
+    If you turned on Sync History with Google, History may also be stored in your
+    Google account’s hidden Drive app-data folder so you can resume on another
+    Android device. Turning sync off in Settings signs you out of Google in the app
+    and <strong>leaves the existing Drive copies in place</strong>; it only stops
+    new writes. To delete that hidden app data, open Google Drive’s
+    <strong>Manage apps</strong> and delete the app data for Connection Canvas.
+    You can also remove the app’s access under Google Account
+    <strong>Security → Third-party connections</strong>.
+  </p>
+  <p>
+    <strong>iPhone and iPad — optional iCloud sync.</strong>
+    If you turned on Sync History with iCloud, History may also be stored in your
+    private CloudKit / iCloud data for that Apple ID. Turning sync off in Settings
+    keeps local History on the device. Manage or remove the app’s iCloud data in
+    iOS Settings → [Your Name] → iCloud. Fully quit and reopen the app after
+    changing this setting.
+  </p>
+  <p>
+    For help, email
+    <a href="mailto:contact@rodrcode.com?subject=Connection%20Canvas%20data">contact@rodrcode.com</a>.
   </p>
 
   <h2>Privacy</h2>
